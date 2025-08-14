@@ -267,8 +267,8 @@ github.com/opencontainers/runtime-spec v1.2.1/go.mod h1:jwyrGlmzljRJv/Fgzds9SsS/
 github.com/openzipkin/zipkin-go v0.1.1/go.mod h1:NtoC/o8u3JlF1lSlyPNswIbeQH9bJTmOf0Erfk+hxe8=
 github.com/pbnjay/memory v0.0.0-20210728143218-7b4eea64cf58 h1:onHthvaw9LFnH4t2DcNVpwGmV9E1BkGknEliJkfwQj0=
 github.com/pbnjay/memory v0.0.0-20210728143218-7b4eea64cf58/go.mod h1:DXv8WO4yhMYhSNPKjeNKa5WY9YCIEBRbNzFFPJbWO6Y=
-github.com/perun-network/channel-service v0.7.1-0.20250707193026-fb07a60604db h1:QHgwzgAwqk3vx6RgNl+fayQSw3NR4lJ9xm8pRlSW8To=
-github.com/perun-network/channel-service v0.7.1-0.20250707193026-fb07a60604db/go.mod h1:LFSPQLURC3bn1l0aXaG1hZw2ltC2mJ3z1cFINKrZP9g=
+github.com/perun-network/channel-service v0.7.1-0.20250813190000-7004c09d9c30 h1:FRDQ0Ab5b8HLLjlFAREnBNG/rpUrqUiKlvoDvL9Ippc=
+github.com/perun-network/channel-service v0.7.1-0.20250813190000-7004c09d9c30/go.mod h1:FXJ0444/VU6SkDxjKkXHranjz+dhKPc9HOFkUp45s9k=
 github.com/perun-network/ckb-sdk-go/v2 v2.2.1-0.20240618093616-6d9d92aa863d h1:bKEECKN7hTIBn7+xTcTf0Z5TexlpktVcIsiRw2OpH8Y=
 github.com/perun-network/ckb-sdk-go/v2 v2.2.1-0.20240618093616-6d9d92aa863d/go.mod h1:nPpBML8fuaM1NgkKCwv2gSHiCv+xKH43fu8LA9LOQUg=
 github.com/perun-network/perun-libp2p-wire v0.2.2 h1:PlZxShX9lTQrzO9EUP/usTItMaKrEoDbqwho4TnJe/4=
@@ -630,10 +630,10 @@ honnef.co/go/tools v0.0.0-20190102054323-c2f93a96b099/go.mod h1:rf3lG4BRIbNafJWh
 honnef.co/go/tools v0.0.0-20190106161140-3f1c8253044a/go.mod h1:rf3lG4BRIbNafJWhAfAdb/ePZxsR/4RtNHQocxwk9r4=
 lukechampine.com/blake3 v1.4.1 h1:I3Smz7gso8w4/TunLKec6K2fn+kyKtDxr/xcQEN84Wg=
 lukechampine.com/blake3 v1.4.1/go.mod h1:QFosUxmjB8mnrWFSNwKmvxHpfY72bmD2tQ0kBMM3kwo=
-perun.network/go-perun v0.12.0 h1:9Cdk5nHFYkegk+2FbqO9SjvgzUvduVWUiiJXrWkAwBA=
-perun.network/go-perun v0.12.0/go.mod h1:uH8iwi75alXDizxxDzH0A+6uqXPbagCpKfl8ECMv/cA=
-perun.network/perun-ckb-backend v0.0.0-20240514141411-35bdf3afa166 h1:Y/3rPrDpspxiMDkh43sV7lkmbSDTM+m37e66kDEidR0=
-perun.network/perun-ckb-backend v0.0.0-20240514141411-35bdf3afa166/go.mod h1:Ebp1GCFpmlSlxuP+fSO9yk/qAllF+6GhRCe7b2533zs=
+perun.network/go-perun v0.12.1-0.20250415090022-4d68d2869b94 h1:m0dJjDt88KINuz/Ig8yJbIU9zb7Xf5mxwTU5gsex03A=
+perun.network/go-perun v0.12.1-0.20250415090022-4d68d2869b94/go.mod h1:uH8iwi75alXDizxxDzH0A+6uqXPbagCpKfl8ECMv/cA=
+perun.network/perun-ckb-backend v0.0.0-20250813171149-24901659357c h1:43h2352eggW68ra2/nybTUBzVdhc9vDxzQhpziL2ols=
+perun.network/perun-ckb-backend v0.0.0-20250813171149-24901659357c/go.mod h1:rZVrLwKeFeZHaPvmo3WjvDOq3ceCtSII1CGforIoAU4=
 polycry.pt/poly-go v0.0.0-20220301085937-fb9d71b45a37 h1:iA5GzEa/hHfVlQpimEjPV09NATwHXxSjWNB0VVodtew=
 polycry.pt/poly-go v0.0.0-20220301085937-fb9d71b45a37/go.mod h1:XUBrNtqgEhN3EEOP/5gh7IBd3xVHKidCjXDZfl9+kMU=
 rsc.io/tmplfunc v0.0.3 h1:53XFQh69AfOa8Tw0Jm7t+GV7KZhOi6jzsCzTtKbMvzU=

@@ -7,7 +7,8 @@ require (
 	github.com/nervosnetwork/ckb-sdk-go/v2 v2.2.0
 	google.golang.org/grpc v1.73.0
 	perun.network/channel-service v0.0.0
-	perun.network/perun-ckb-backend v0.0.0-20240514141411-35bdf3afa166
+	perun.network/go-perun v0.12.1-0.20250415090022-4d68d2869b94
+	perun.network/perun-ckb-backend v0.0.0-20250813171149-24901659357c
 	polycry.pt/poly-go v0.0.0-20220301085937-fb9d71b45a37
 )
 
@@ -134,9 +135,8 @@ require (
 	google.golang.org/protobuf v1.36.6 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	lukechampine.com/blake3 v1.4.1 // indirect
-	perun.network/go-perun v0.12.0 // indirect
 )
 
 replace github.com/nervosnetwork/ckb-sdk-go/v2 v2.2.0 => github.com/perun-network/ckb-sdk-go/v2 v2.2.1-0.20240618093616-6d9d92aa863d
 
-replace perun.network/channel-service => github.com/perun-network/channel-service v0.7.1-0.20250707193026-fb07a60604db
+replace perun.network/channel-service => github.com/perun-network/channel-service v0.7.1-0.20250813190000-7004c09d9c30

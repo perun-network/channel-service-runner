@@ -18,6 +18,8 @@ import (
 	"perun.network/channel-service/rpc/proto"
 	"perun.network/channel-service/service"
 	"perun.network/channel-service/wallet"
+	"perun.network/go-perun/channel"
+	bchannel "perun.network/perun-ckb-backend/channel"
 	"perun.network/perun-ckb-backend/wallet/address"
 	"perun.network/perun-ckb-backend/wallet/external"
 	"polycry.pt/poly-go/sortedkv/leveldb"
@@ -176,7 +178,7 @@ func Start() {
 	if err != nil {
 		log.Fatalf("Failed to listen on %s: %v", config.Host, err)
 	}
-
+	channel.RegisterApp(bchannel.NewDefaultTempApp())
 	walletServiceClient := setupWalletServiceClient(config.WSSURL)
 
 	channelService, err := service.NewChannelService(walletServiceClient, network, rpcNodeUrl, deploy, nil, db)
